@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "winnotch"
+version = "2.5.0"
+description = "A small notch at the top of your Windows screen: one task at a time, with Claude Code one click away"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Environment :: Win32 (MS Windows)",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Rust",
+    "Topic :: Office/Business :: Scheduling",
+]
+
+[project.scripts]
+notch = "winnotch:main"
+winnotch = "winnotch:main"
+
+[tool.setuptools]
+packages = ["winnotch"]
+
+[tool.setuptools.package-data]
+winnotch = ["Notch.exe"]

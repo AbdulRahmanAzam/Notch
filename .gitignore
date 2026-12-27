@@ -3,3 +3,6 @@ obj/
 dist/
 target/
 *.user
+__pycache__/
+*.egg-info/
+pip/winnotch/Notch.exe

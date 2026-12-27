@@ -51,6 +51,7 @@ Needs Rust (the `x86_64-pc-windows-gnu` toolchain) and MinGW. Nothing is downloa
 
     .\install.ps1                 build, install, start, and remove the build files
     .\install.ps1 -Uninstall      remove (tasks are kept)
+    .\pip\build.ps1               make the package for `pip install winnotch`, in pip\dist
     cd rust; cargo test           rules: parsing, clock, queue, saving
 
 `Notch.exe --data <folder>` runs a separate copy with its own tasks and hackathons.
@@ -72,5 +73,7 @@ In a debug build, `NOTCH_SCALE=1.5` tries out another screen scaling, `NOTCH_CLA
 - `rust/src/access.rs`: names the buttons for screen readers, only when one asks.
 - `rust/src/sys.rs`: the Windows functions used.
 - `rust/src/main.rs`: start-up, messages and the main loop, which sleeps whenever nothing moves.
+
+- `pip/`: the package on PyPI, which brings the finished program and a `notch` command.
 
 `src/`, `tests/` and `install-dotnet.ps1` are the first version, in C#/.NET. It reads and writes the same tasks file.
